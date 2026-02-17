@@ -1,0 +1,17 @@
+=== 初始状态 (无关键节点) ===
+  Mean opinion: 0.3989
+  Mean trust:   0.6980
+  O >= 0.6 (强犹豫): 888
+  O >= 0.3 (犹豫):   3289
+  O < 0.3 (接受):    1752
+  trust > 0.5:       5041
+t=   1 | HR=0.9456 | VR=0.0254 | Trust=0.6973 | Vaccinated=  128 | UnVac= 4913 | O>=0.6=   4 | MeanO_unvac=0.4021
+t=   2 | HR=0.9669 | VR=0.0302 | Trust=0.6975 | Vaccinated=  152 | UnVac= 4889 | O>=0.6=   0 | MeanO_unvac=0.3983
+t=   3 | HR=0.9568 | VR=0.0359 | Trust=0.6977 | Vaccinated=  181 | UnVac= 4860 | O>=0.6=   0 | MeanO_unvac=0.3944
+t=   5 | HR=0.9187 | VR=0.0649 | Trust=0.6984 | Vaccinated=  327 | UnVac= 4714 | O>=0.6=   0 | MeanO_unvac=0.3881
+t=  10 | HR=0.7266 | VR=0.2305 | Trust=0.6977 | Vaccinated= 1162 | UnVac= 3879 | O>=0.6=   0 | MeanO_unvac=0.3736
+t=  20 | HR=0.1811 | VR=0.7810 | Trust=0.6970 | Vaccinated= 3937 | UnVac= 1104 | O>=0.6=   0 | MeanO_unvac=0.3416
+t=  50 | HR=0.0000 | VR=1.0000 | Trust=nan | Vaccinated= 5041 | UnVac=    0 | O>=0.6=   0 | MeanO_unvac=nan
+t= 100 | HR=0.0000 | VR=1.0000 | Trust=nan | Vaccinated= 5041 | UnVac=    0 | O>=0.6=   0 | MeanO_unvac=nan
+t= 200 | HR=0.0000 | VR=1.0000 | Trust=nan | Vaccinated= 5041 | UnVac=    0 | O>=0.6=   0 | MeanO_unvac=nan
+t= 500 | HR=0.0000 | VR=1.0000 | Trust=nan | Vaccinated= 5041 | UnVac=    0 | O>=0.6=   0 | MeanO_unvac=nan
